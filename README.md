@@ -1,4 +1,4 @@
-### Hi, I'm Caio César
+### Hi, I'm Caio Sampaio
 
 **Senior Full Stack Engineer** based in Brazil. About seven years building web applications and complex systems, with a degree in Computer Science. These days I focus on AI-powered products and developer tooling: local models, guardrails, evaluation and shipping desktop software.
 
