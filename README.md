@@ -13,6 +13,7 @@
 | **[CatScribe Translate](https://caioocesar.github.io/projects/catscribe/)** | Offline-first translation workspace for books, documents and subtitles. Tauri + React + Node + Python, local MT engines and guarded LLM refinement. [catscribetranslate.com](https://catscribetranslate.com/) | Desktop public beta |
 | **[SEON](https://caioocesar.github.io/projects/seon/)** | Research on a personal AI agent where a deterministic core holds all authority and models only propose. Go. | Private · in development |
 | **[AssetPipeline](https://caioocesar.github.io/projects/asset-pipeline/)** | Provenance-first pipeline that generates, processes in Blender, validates and delivers game assets to Unreal and Unity. Python. | Private · in development |
+| **[Wheel of Time Community Mod](https://caioocesar.github.io/projects/wheel-of-time-community-mod/)** | Unofficial, public engineering project: a Direct3D 11 renderer for a 1999 Unreal Engine 1 game, a co-op mode and the tooling around them. C++, UnrealScript, Python. No game content included. [Source](https://github.com/caioocesar/wot-community-mod) | Public · in development |
 
 #### Open source — 8 merged pull requests
 
